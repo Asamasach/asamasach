@@ -23,7 +23,6 @@ AI engineer with **6+ years** of building production computer vision systems for
 |---|---|
 | [**geohab-mlwg**](https://github.com/Asamasach/geohab-mlwg) | **1st place**, GeoHab 2026 Kaggle competition: benthic habitat classification from multibeam sonar (GBDT + CNN ensemble, spatial CV) |
 | [**industrial-defect-detection**](https://github.com/Asamasach/industrial-defect-detection) | Real-time YOLO defect detection, with demo videos from live production lines ([live demo](https://huggingface.co/spaces/smartfalcon-ai/Industrial-Defect-Detection)) |
-| [**monitait_vision_engine**](https://github.com/SMART-FALCON-AI/monitait_vision_engine) | Industrial inspection and quality control platform for manufacturing |
 | [**monitait_watcher_jet**](https://github.com/SMART-FALCON-AI/monitait_watcher_jet) | Hardware and software for monitoring industrial applications |
 | [**skin-lesion-classification**](https://github.com/Asamasach/skin-lesion-classification) | 7-class dermoscopy classifier with Grad-CAM, t-SNE and an ablation study |
 | [**barcode-scanner-preprocessing**](https://github.com/Asamasach/barcode-scanner-preprocessing) | DataMatrix decoding on patterned surfaces: direct decoding raised from 76.0% to 99.8% on 6,198 images |
