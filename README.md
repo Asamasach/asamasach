@@ -83,10 +83,3 @@ These are inspection machines I built, filmed on live production lines.
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
----
-
-<p align="center">
-<b>Open to AI / ML / computer vision engineering roles (on-site, hybrid or remote). Ready to relocate.</b><br>
-Email: s.mehdi.sadat.h@gmail.com
-</p>
