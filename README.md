@@ -46,6 +46,7 @@ These are inspection machines I built, filmed on live production lines.
 
 | Project | What it is |
 |---|---|
+| [**monitait_vision_engine**](https://github.com/SMART-FALCON-AI/monitait_vision_engine) | Industrial inspection and quality control platform for manufacturing: the engine behind the inspection machines shown above |
 | [**geohab-mlwg**](https://github.com/Asamasach/geohab-mlwg) | **1st place**, GeoHab 2026 Kaggle competition: benthic habitat classification from multibeam sonar (GBDT + CNN ensemble, spatial CV) |
 | [**industrial-defect-detection**](https://github.com/Asamasach/industrial-defect-detection) | Real-time YOLO defect detection, with demo videos from live production lines ([live demo](https://huggingface.co/spaces/smartfalcon-ai/Industrial-Defect-Detection)) |
 | **Remote Sensing Label Noise Analysis** | Methods to reduce the effect of noisy labels in remote sensing imagery |
