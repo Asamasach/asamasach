@@ -1,8 +1,8 @@
 <h1 align="center">Mehdi Sadat Hosseini</h1>
-<h3 align="center">I build computer vision that runs on real factory floors.</h3>
+<h3 align="center">I build computer vision and LLM systems that run on real factory floors.</h3>
 
 <p align="center">
-AI engineer with <b>6+ years</b> and <b>100+ industrial projects</b>: from camera and lighting setup, to data and model training, to edge deployment and the screen the operator looks at.
+AI engineer with <b>6+ years</b> and <b>100+ industrial projects</b>: from camera and lighting setup, to data and model training, to edge deployment and the screen the operator looks at. Lately also LLM agents that answer operators' questions from live production data.
 </p>
 
 <p align="center">
@@ -35,6 +35,8 @@ These are inspection machines I built, filmed on live production lines.
 | **Production computer vision, end to end** (data, model, deployment, monitoring) | **20 inspection machines** in production, **over 99% uptime**, **more than 1 billion goods** inspected |
 | **Real-time detection on edge devices** (YOLO, ONNX Runtime, TensorRT, int8 / fp16) | **mAP@0.5 above 92% at 60 fps**, with class imbalance of about **1:500** over **50,000+ images** |
 | **Foundation models and VLMs** (SAM, YOLOE, Qwen3) | Multi-modal auto-labeling pipeline: **~90% less annotation effort**, **250,000+ annotations** on [ai-trainer.monitait.com](https://ai-trainer.monitait.com) |
+| **LLM agents with tool calling** (SQL, live data, internal APIs, MCP, human approval) | Production assistant in [monitait_vision_engine](https://github.com/SMART-FALCON-AI/monitait_vision_engine): multi-step tool-calling agent with a read-only SQL sandbox, prompt-injection handling and operator-approved config changes |
+| **Fine-tuning and evaluation** (SFT with QLoRA, LangGraph, Ollama) | [Offline assistant experiment](https://github.com/SMART-FALCON-AI/monitait_vision_engine/blob/main/llm_finetune/report/REPORT.md): Qwen2.5-1.5B fine-tuned on one 8 GB laptop GPU; right first tool **25% to 71%**, SQL on the real schema **21% to 82%** on 150 held-out questions (synthetic data, measured) |
 | **Hard data problems** (noisy labels, imbalance, spatial evaluation) | **1st place**, [GeoHab 2026 Kaggle competition](https://github.com/Asamasach/geohab-mlwg) |
 | **Classical image processing when deep learning is overkill** | DataMatrix decoding on patterned surfaces: **76.0% to 99.8%** on **6,198 images** |
 | **Platforms and MLOps** (Docker, Kafka, ELK, Jenkins, Ansible) | [Monitait.com](https://monitait.com): factory teams upload data, train defect models and deploy real-time inference to production lines |
@@ -47,6 +49,7 @@ These are inspection machines I built, filmed on live production lines.
 | Project | What it is |
 |---|---|
 | [**monitait_vision_engine**](https://github.com/SMART-FALCON-AI/monitait_vision_engine) | Industrial inspection and quality control platform for manufacturing: the engine behind the inspection machines shown above |
+| [**llm_finetune**](https://github.com/SMART-FALCON-AI/monitait_vision_engine/tree/main/llm_finetune) | Offline AI assistant for factories: QLoRA fine-tune of Qwen2.5-1.5B for tool calling, served by Ollama, plus a LangGraph agent with per-operator memory and an approval pause. [Report](https://github.com/SMART-FALCON-AI/monitait_vision_engine/blob/main/llm_finetune/report/REPORT.md) with measured results and known problems |
 | [**geohab-mlwg**](https://github.com/Asamasach/geohab-mlwg) | **1st place**, GeoHab 2026 Kaggle competition: benthic habitat classification from multibeam sonar (GBDT + CNN ensemble, spatial CV) |
 | [**industrial-defect-detection**](https://github.com/Asamasach/industrial-defect-detection) | Real-time YOLO defect detection, with demo videos from live production lines ([live demo](https://huggingface.co/spaces/smartfalcon-ai/Industrial-Defect-Detection)) |
 | **Remote Sensing Label Noise Analysis** | Methods to reduce the effect of noisy labels in remote sensing imagery |
@@ -76,6 +79,10 @@ These are inspection machines I built, filmed on live production lines.
 ![TensorRT](https://img.shields.io/badge/TensorRT-76B900?logo=nvidia&logoColor=white)
 ![SAM](https://img.shields.io/badge/SAM-0467DF)
 ![VLMs](https://img.shields.io/badge/VLMs-Qwen3-6E40C9)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
